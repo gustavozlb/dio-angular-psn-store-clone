@@ -1,9 +1,13 @@
-<a href="#" class="card__container">
+<a
+	[href]="storeLink"
+	target="_blank"
+	rel="noopener noreferrer"
+	class="card__container"
+>
 	<img
 		class="card__img"
-		[src]=[gameCover]
-		alt=""
-		srcset=""
+		[src]="gameCover"
+		alt="{{gameTitle}}"
 	>
 	<app-card-label
 		gameLabel="{{gameLabel}}"
