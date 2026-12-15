@@ -1,10 +1,21 @@
-.home__container{
+.home__container {
 	width: 90%;
-	margin: auto;
-	padding-top: 50px;
-	display: flex;
+	max-width: 1400px;
+	margin: 0 auto;
+	padding: 50px 0 20px;   
+	box-sizing: border-box;
 
-	justify-content: space-around;
-	align-items: baseline;
-	flex-wrap: wrap;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 20px;
+	justify-items: center;
+	align-items: start;
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+	.home__container {
+		width: 94%;
+		gap: 14px;
+	}
 }
